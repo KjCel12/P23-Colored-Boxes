@@ -1,0 +1,39 @@
+body {
+  background-color: #f4f4f4;
+}
+
+h1 {
+  font-family: arial;
+  text-align: center;
+}
+
+.color-grid-1 {
+  display: flex;
+  justify-content: space-between;
+}
+
+.color-box {
+  width: 40px;
+  height: 40px;
+  border-radius: 10px;
+}
+
+.color1 {
+  background-color: #00FF00;
+}
+
+.color2 {
+  background-color: rgb(128, 0, 128);
+}
+
+.color3 {
+  background-color: orange; 
+}
+
+.color4 {
+  background-color: hsl(30, 59%, 41%);
+}
+
+.color5 {
+  background-color: red;
+}
